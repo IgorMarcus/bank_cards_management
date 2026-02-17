@@ -1,0 +1,3 @@
+databaseChangeLog:
+  - include:
+      file: classpath:db/migration/V1__create_initial_schema.yaml

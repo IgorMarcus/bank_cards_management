@@ -1,0 +1,85 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+.idea_modules/
+
+### Eclipse ###
+.settings/
+.classpath
+.project
+*.prefs
+
+### NetBeans ###
+nbproject/
+.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### Maven ###
+log/
+!/**/src/main/**/log/
+!/**/src/test/**/log/
+*.log
+*.tmp
+*.temp
+
+### Spring Boot ###
+!/**/src/main/**/static/
+!/**/src/main/**/templates/
+!/**/src/main/**/public/
+
+### Docker ###
+mysql_data/
+*.pid
+*.seed
+*.pid.lock
+
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Logs ###
+logs/
+*.log
+spring-boot-logger/
+
+### Application properties ###
+*.properties
+!application.properties
+!application.yml
+!application.yaml
+
+### Test reports ###
+test-output/
+surefire-reports/
+
+### Ignore all local configs ###
+application-local.yml
+application-dev.yml
+application-prod.yml
+
+### Secret files ###
+*.secret
+*.key
+*.p12
+*.jks
+
+### Temporary files ###
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*~
